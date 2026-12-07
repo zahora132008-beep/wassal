@@ -5,9 +5,9 @@
 
 // 1. SUPABASE CONFIGURATION
 
-const SUPABASE_URL = "YOUR_SUPABASE_URL";
+const SUPABASE_URL = "https://eixfugowvyomspifbzry.supabase.co";
 
-const SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_KEY";
+const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImVpeGZ1Z293dnlvbXNwaWZienJ5Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY2NjkyMDMsImV4cCI6MjExMjI0NTIwM30.luzbGLsF_pPANQxYyeTZUWQ9KTMI1ZXvNjY273_NX8g";
 
 const supabaseReady =
   SUPABASE_URL.startsWith("https://") &&
